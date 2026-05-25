@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "peek-dspy"
+version = "0.1.0"
+description = "Minimal DSPy port of PEEK: context map as an orientation cache for long-context LLM agents."
+authors = ["mxpv"]
+readme = "README.md"
+packages = [{ include = "peek_dspy" }]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.14"
+dspy = "^3.0"
+pydantic = "^2.0"
+tiktoken = ">=0.8"
+python-dotenv = "^1.2.2"
+rich = "^15.0.0"
+
+[tool.poetry.group.dev.dependencies]
+ruff = "^0.6"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
